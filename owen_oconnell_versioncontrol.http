@@ -1,0 +1,6 @@
+@owen_oconnell_versioncontrol_HostAddress = http://localhost:5235
+
+GET {{owen_oconnell_versioncontrol_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
